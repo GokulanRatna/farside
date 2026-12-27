@@ -39,14 +39,6 @@ Those four are screenshots. It's one round Moon with real orbits, so things fall
 
 These are based on the game's own designs. The ship fight is planned and isn't in the game yet. There are more on [the game's page](https://gokulan.uk/projects/farside/).
 
-## Coming next: the story
-
-A corporal, a mechanic and her father. We're writing it as a book first, then building it into the game.
-
-![Two people leaning on a workbench over a tank wheel](art-wheel.jpg)
-
-*Concept art. Talking about a wheel, supposedly.*
-
 ## Opening it the first time
 
 It isn't signed with a paid developer account yet, so each system warns you once.
