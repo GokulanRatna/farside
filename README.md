@@ -30,14 +30,14 @@ It was called Moon Tanks until now. If you have 0.12.0 or later on Windows or a 
 
 Those four are screenshots. It's one round Moon with real orbits, so things fall, fly and come back the way they really would.
 
-## Paintings of it
+## Concept art
 
 | | |
 |---|---|
 | ![A tank lifting off as a missile breaks up beside it](art-fight.jpg) | ![Someone climbing the ladder of a patrol boat](art-steal.jpg) |
 | ![A space station at the top of an elevator cable](art-port.jpg) | ![Two ships fighting over the Moon](art-shipfight.jpg) |
 
-Concept art, made with AI tools from the game's own designs. The ship fight is planned and isn't in the game yet. There are more on [the game's page](https://gokulan.uk/projects/farside/).
+These are based on the game's own designs. The ship fight is planned and isn't in the game yet. There are more on [the game's page](https://gokulan.uk/projects/farside/).
 
 ## Coming next: the story
 
@@ -45,7 +45,7 @@ A corporal, a mechanic and her father. We're writing it as a book first, then bu
 
 ![Two people leaning on a workbench over a tank wheel](art-wheel.jpg)
 
-*Concept art, made with AI tools. Talking about a wheel, supposedly.*
+*Concept art. Talking about a wheel, supposedly.*
 
 ## Opening it the first time
 
